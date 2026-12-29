@@ -1,7 +1,7 @@
 # Out Run per turbo R + V9990
 
 > [!WARNING]
-> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la v1.6 corregge la strada mancante vista su un FS-A1ST vero, ma finora è stata provata solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: v1.6 fixes the missing road seen on a real FS-A1ST, but so far it has only been tested on emulator.
+> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la v1.7 corregge altri difetti grafici visti su macchine vere, ma finora è stata provata solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: v1.7 fixes more graphics glitches seen on real machines, but so far it has only been tested on emulator.
 
 *(English below)*
 
@@ -13,9 +13,9 @@ Versione migliorata, amatoriale e gratuita, di Out Run per MSX2 (1988). Paesaggi
 
 ## Scaricare
 
-**[Scarica la v1.6](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.6_patch.zip)** (`OutRun_V9990_v1.6_patch.zip`)
+**[Scarica la v1.7](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.7_patch.zip)** (`OutRun_V9990_v1.7_patch.zip`)
 
-Se hai la v1.5 passa a questa: su alcune schede V9990 vere, con la v1.5, la strada non si vedeva.
+Se hai una versione precedente passa a questa: con la v1.6, su macchine vere, dopo un po' la grafica in gara poteva sporcarsi. La v1.6 resta nelle [Releases](../../releases).
 
 ## Cosa serve
 
@@ -36,7 +36,7 @@ Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
 
 1. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di
    `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 byte, CRC32 `69CF61FB`)
-2. Salva come `OUTRUN2M.ROM` (CRC32 `90527AC9`) oppure `OUTRUN4M.ROM` (CRC32 `C85FB329`)
+2. Salva come `OUTRUN2M.ROM` (CRC32 `B0B7C3F4`) oppure `OUTRUN4M.ROM` (CRC32 `C2C0F376`)
 3. Con la MegaFlashROM SCC+ SD: `OPFXSD OUTRUN2M.ROM /A8 /U`
 
 La musica usa l'FM interno del turbo R. Per sentirla su una MoonSound (OPL4) tieni premuto il tasto O (la lettera) mentre scegli 1 o 2 nel menu, finché non parte la musica.
@@ -53,9 +53,9 @@ A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes,
 
 > **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
 
-**[Download v1.6](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.6_patch.zip)** (`OutRun_V9990_v1.6_patch.zip`)
+**[Download v1.7](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.7_patch.zip)** (`OutRun_V9990_v1.7_patch.zip`)
 
-If you have v1.5, please move to this one: on some real V9990 cards v1.5 did not show the road.
+If you have an earlier version, please move to this one: with v1.6, on real machines, the race graphics could glitch after a while. v1.6 is still in the [Releases](../../releases).
 
 **You need**
 
@@ -71,7 +71,7 @@ It also runs on openMSX: see `README.txt`.
 
 1. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of
    `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 bytes, CRC32 `69CF61FB`)
-2. Save it as `OUTRUN2M.ROM` (CRC32 `90527AC9`) or `OUTRUN4M.ROM` (CRC32 `C85FB329`)
+2. Save it as `OUTRUN2M.ROM` (CRC32 `B0B7C3F4`) or `OUTRUN4M.ROM` (CRC32 `C2C0F376`)
 3. With the MegaFlashROM SCC+ SD: `OPFXSD OUTRUN2M.ROM /A8 /U`
 
 The music uses the internal FM of the turbo R. To hear it on a MoonSound (OPL4), hold the letter O while you choose 1 or 2 in the menu, until the music starts.
