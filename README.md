@@ -1,7 +1,7 @@
 # Out Run per turbo R + V9990
 
 > [!WARNING]
-> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la v1.5 finora è stata provata solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: so far v1.5 has only been tested on emulator.
+> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la v1.6 corregge la strada mancante vista su un FS-A1ST vero, ma finora è stata provata solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: v1.6 fixes the missing road seen on a real FS-A1ST, but so far it has only been tested on emulator.
 
 *(English below)*
 
@@ -13,12 +13,14 @@ Versione migliorata, amatoriale e gratuita, di Out Run per MSX2 (1988). Paesaggi
 
 ## Scaricare
 
-Vai in [Releases](../../releases) e scarica `OutRun_V9990_v1.5_patch.zip`.
+**[Scarica la v1.6](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.6_patch.zip)** (`OutRun_V9990_v1.6_patch.zip`)
+
+Se hai la v1.5 passa a questa: su alcune schede V9990 vere, con la v1.5, la strada non si vedeva.
 
 ## Cosa serve
 
 - un MSX turbo R: Panasonic FS-A1GT oppure FS-A1ST (bastano i 256 KB di serie)
-- una scheda V9990, che disegna tutto: non serve sovrapporre l'immagine a quella dell'MSX
+- una scheda V9990 con 512 KB di memoria video, che disegna tutto: non serve sovrapporre l'immagine a quella dell'MSX
 - una cartuccia flash da almeno 2 MB
 
 Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
@@ -34,10 +36,10 @@ Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
 
 1. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di
    `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 byte, CRC32 `69CF61FB`)
-2. Salva come `OUTRUN2M.ROM` (CRC32 `990C5BC7`) oppure `OUTRUN4M.ROM` (CRC32 `6D340293`)
+2. Salva come `OUTRUN2M.ROM` (CRC32 `90527AC9`) oppure `OUTRUN4M.ROM` (CRC32 `C85FB329`)
 3. Con la MegaFlashROM SCC+ SD: `OPFXSD OUTRUN2M.ROM /A8 /U`
 
-Con una MoonSound (OPL4) la musica passa da sola su quella. Altrimenti usa l'FM interna del turbo R.
+La musica usa l'FM interno del turbo R. Per sentirla su una MoonSound (OPL4) tieni premuto il tasto O (la lettera) mentre scegli 1 o 2 nel menu, finché non parte la musica.
 
 ## Lo provi?
 
@@ -51,12 +53,14 @@ A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes,
 
 > **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
 
-**Download:** go to [Releases](../../releases) and get `OutRun_V9990_v1.5_patch.zip`.
+**[Download v1.6](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.6_patch.zip)** (`OutRun_V9990_v1.6_patch.zip`)
+
+If you have v1.5, please move to this one: on some real V9990 cards v1.5 did not show the road.
 
 **You need**
 
 - an MSX turbo R: Panasonic FS-A1GT or FS-A1ST (its 256 KB are enough)
-- a V9990 card, which draws everything: no superimposing needed
+- a V9990 card with 512 KB of video memory, which draws everything: no superimposing needed
 - a flash cartridge of 2 MB or more
 
 It also runs on openMSX: see `README.txt`.
@@ -67,10 +71,10 @@ It also runs on openMSX: see `README.txt`.
 
 1. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of
    `Outrun - Sega (1988) [Enhanced SMS 3D BGM].rom` (393216 bytes, CRC32 `69CF61FB`)
-2. Save it as `OUTRUN2M.ROM` (CRC32 `990C5BC7`) or `OUTRUN4M.ROM` (CRC32 `6D340293`)
+2. Save it as `OUTRUN2M.ROM` (CRC32 `90527AC9`) or `OUTRUN4M.ROM` (CRC32 `C85FB329`)
 3. With the MegaFlashROM SCC+ SD: `OPFXSD OUTRUN2M.ROM /A8 /U`
 
-With a MoonSound (OPL4) the music moves to it by itself. Otherwise it uses the internal FM of the turbo R.
+The music uses the internal FM of the turbo R. To hear it on a MoonSound (OPL4), hold the letter O while you choose 1 or 2 in the menu, until the music starts.
 
 **Trying it?** Fill in `SCHEDA_PROVA.txt` from the zip, or write in [Issues](../../issues). Two lines are enough: does it start, is it smooth, can you hear the music.
 
