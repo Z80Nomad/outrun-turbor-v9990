@@ -1,7 +1,7 @@
 # Out Run per turbo R + V9990
 
 > [!WARNING]
-> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la v1.8 è stata provata su macchine vere, le ultime correzioni della v1.9 per ora solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: v1.8 has been tried on real machines, the last fixes in v1.9 only on emulator so far.
+> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la 2 MB è stata provata su un FS-A1GT vero con Powergraph Light, la 4 MB e l'FS-A1ST per ora solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: the 2 MB version has been tried on a real FS-A1GT with a Powergraph Light, the 4 MB version and the FS-A1ST only on emulator so far.
 
 *(English below)*
 
@@ -13,9 +13,9 @@ Versione migliorata, amatoriale e gratuita, di Out Run per MSX2 (1988). Paesaggi
 
 ## Scaricare
 
-**[Scarica la v1.9](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.9_patch.zip)** (`OutRun_V9990_v1.9_patch.zip`)
+**[Scarica la v2.0](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.0_patch.zip)** (`OutRun_V9990_v2.0_patch.zip`)
 
-**Novità della v1.9:** le canzoni ora sono quelle giuste: Magical Sound Shower, Passing Breeze e Splash Wave. Prima i titoli erano questi, ma due canzoni su tre erano altre. Corretto lo schermo che restava blu dopo il titolo dalla seconda partita. Rivisti gli urti con le altre auto e tolti alcuni difetti nel cielo della prima tappa. Le versioni precedenti restano nelle [Releases](../../releases).
+**Novità della v2.0:** tolti i lampi di colore nella schermata START, che si vedevano sulle macchine vere. Le righe della strada sono più diritte e quelle di corsia arrivano fin quasi all'orizzonte. Tolti anche i lampi prima e dopo la mappa, e la classifica compare già pronta. Le versioni precedenti restano nelle [Releases](../../releases).
 
 ## Cosa serve
 
@@ -38,7 +38,7 @@ Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
 
 1. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
-2. Salva come `OUTRUN2M.ROM` (CRC32 `9E05710F`) oppure `OUTRUN4M.ROM` (CRC32 `E3BFE22D`)
+2. Salva come `OUTRUN2M.ROM` (CRC32 `8D1D2348`) oppure `OUTRUN4M.ROM` (CRC32 `BDE43161`)
 3. Con la MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. La 4 MB con SofaROM non parte, serve `OPFXSD OUTRUN4M.ROM /A8 /U`
 
 La musica usa l'FM interno del turbo R. Per sentirla su una MoonSound (OPL4) tieni premuto il tasto O (la lettera) mentre scegli 1 o 2 nel menu, finché non parte la musica.
@@ -55,9 +55,9 @@ A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes,
 
 > **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
 
-**[Download v1.9](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v1.9_patch.zip)** (`OutRun_V9990_v1.9_patch.zip`)
+**[Download v2.0](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.0_patch.zip)** (`OutRun_V9990_v2.0_patch.zip`)
 
-**New in v1.9:** the songs are now the right ones: Magical Sound Shower, Passing Breeze and Splash Wave. The titles were these before, but two songs out of three were different ones. The screen no longer stays blue after the title from the second game on. Collisions with other cars have been revised, and some faults in the sky of the first stage are gone. Earlier versions are still in the [Releases](../../releases).
+**New in v2.0:** the colour flashes on the START screen, seen on real machines, are gone. Road lines are straighter and lane markings now reach almost to the horizon. The flashes before and after the map are gone too, and the high score table appears already complete. Earlier versions are still in the [Releases](../../releases).
 
 **You need**
 
@@ -67,7 +67,7 @@ A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes,
 
 It also runs on openMSX: see `README.txt`.
 
-**Which version:** 2 MB for any flash cartridge with ASCII8 mapper, Carnivore2 included. 4 MB for the MegaFlashROM SCC+ SD, for cartridges with the NEO-8 mapper such as the MSX Pico+ (firmware 2.12 or later, not tested on the real thing yet) and for openMSX, with a landscape that changes twice in every stage.
+**Which version:** 2 MB for any flash cartridge with ASCII8 mapper, Carnivore2 included. 4 MB for the MegaFlashROM SCC+ SD, for cartridges with the NEO-8 mapper such as the MSX Pico+ (firmware 2.12 or later) and for openMSX, with a landscape that changes twice in every stage.
 
 **How to start**
 
@@ -75,7 +75,7 @@ It also runs on openMSX: see `README.txt`.
 
 1. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
-2. Save it as `OUTRUN2M.ROM` (CRC32 `9E05710F`) or `OUTRUN4M.ROM` (CRC32 `E3BFE22D`)
+2. Save it as `OUTRUN2M.ROM` (CRC32 `8D1D2348`) or `OUTRUN4M.ROM` (CRC32 `BDE43161`)
 3. With the MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. The 4 MB version does not start from SofaROM: use `OPFXSD OUTRUN4M.ROM /A8 /U`
 
 The music uses the internal FM of the turbo R. To hear it on a MoonSound (OPL4), hold the letter O while you choose 1 or 2 in the menu, until the music starts.
