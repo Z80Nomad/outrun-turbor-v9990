@@ -1,7 +1,7 @@
 # Out Run per turbo R + V9990
 
 > [!WARNING]
-> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la 2 MB è stata provata su un FS-A1GT vero con Powergraph Light, la 4 MB e l'FS-A1ST per ora solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: the 2 MB version has been tried on a real FS-A1GT with a Powergraph Light, the 4 MB version and the FS-A1ST only on emulator so far.
+> **SERVE UN MSX turbo R CON UNA SCHEDA V9990** (GFX9000, Powergraph, Neo9990...). È una **versione di prova**: la 2 MB e la 4 MB sono state provate su un FS-A1GT vero con Powergraph Light, l'FS-A1ST per ora solo su emulatore.<br><br>**YOU NEED AN MSX turbo R WITH A V9990 CARD** (GFX9000, Powergraph, Neo9990...). This is a **test version**: the 2 MB and 4 MB versions have been tried on a real FS-A1GT with a Powergraph Light, the FS-A1ST only on emulator so far.
 
 *(English below)*
 
@@ -39,7 +39,7 @@ Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
 1. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
 2. Salva come `OUTRUN2M.ROM` (CRC32 `8D1D2348`) oppure `OUTRUN4M.ROM` (CRC32 `BDE43161`)
-3. Con la MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. La 4 MB con SofaROM non parte, serve `OPFXSD OUTRUN4M.ROM /A8 /U`
+3. Con la MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. La 4 MB con SofaROM non parte, serve `OPFXSD OUTRUN4M.ROM /A8 /U /X`
 
 La musica usa l'FM interno del turbo R. Per sentirla su una MoonSound (OPL4) tieni premuto il tasto O (la lettera) mentre scegli 1 o 2 nel menu, finché non parte la musica.
 
@@ -76,7 +76,7 @@ It also runs on openMSX: see `README.txt`.
 1. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
 2. Save it as `OUTRUN2M.ROM` (CRC32 `8D1D2348`) or `OUTRUN4M.ROM` (CRC32 `BDE43161`)
-3. With the MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. The 4 MB version does not start from SofaROM: use `OPFXSD OUTRUN4M.ROM /A8 /U`
+3. With the MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. The 4 MB version does not start from SofaROM: use `OPFXSD OUTRUN4M.ROM /A8 /U /X`
 
 The music uses the internal FM of the turbo R. To hear it on a MoonSound (OPL4), hold the letter O while you choose 1 or 2 in the menu, until the music starts.
 
