@@ -9,7 +9,7 @@ Versione migliorata, amatoriale e gratuita, di Out Run per MSX2 (1988). Paesaggi
 
 ![Out Run per turbo R e V9990](schermata.png)
 
-> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non sono inclusi: per favore non chiederli e non condividerli qui.
+> **Qui trovi solo la patch.** La ROM del gioco e i BIOS non li posso includere, quindi serve la tua copia. Grazie per la comprensione!
 
 ## Scaricare
 
@@ -53,7 +53,7 @@ Compila `SCHEDA_PROVA.txt`, che trovi nello zip, oppure scrivi in [Issues](../..
 
 A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes, cars and the start have been redrawn for the V9990, and road and objects move at 60 frames per second.
 
-> **This page contains the patch only.** The game ROM and the BIOS files are not included: please do not ask for them or share them here.
+> **This page contains the patch only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
 **[Download v2.0](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.0_patch.zip)** (`OutRun_V9990_v2.0_patch.zip`)
 
