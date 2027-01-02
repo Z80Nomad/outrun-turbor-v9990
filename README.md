@@ -103,5 +103,11 @@ The music uses the internal FM of the turbo R. With a MoonSound (OPL4), press th
 - Musica FM / FM music: "Enhanced SMS BGM", ToughkidCST (2024)
 - Intonazione MoonSound / MoonSound tuning: Clemens Ladisch (BSD)
 
+### Grazie a / Thanks to
+
+Marcel Delorme, Gianluca Lazzari, Cristiano Almeida Gonçalves, Rodolphe Carrion e Gius, per le prove, le idee e le segnalazioni.
+
+Marcel Delorme, Gianluca Lazzari, Cristiano Almeida Gonçalves, Rodolphe Carrion and Gius, for their tests, ideas and reports.
+
 Out Run è un marchio di Sega. Progetto amatoriale, non affiliato a Sega.
 Out Run is a trademark of Sega. Fan project, not affiliated with Sega.
