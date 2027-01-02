@@ -13,9 +13,15 @@ Versione migliorata, amatoriale e gratuita, di Out Run per MSX2 (1988). Paesaggi
 
 ## Scaricare
 
-**[Scarica la v2.0](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.0_patch.zip)** (`OutRun_V9990_v2.0_patch.zip`)
+**[Scarica la v2.1](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.1_patch.zip)** (`OutRun_V9990_v2.1_patch.zip`)
 
-**Novità della v2.0:** tolti i lampi di colore nella schermata START, che si vedevano sulle macchine vere. Le righe della strada sono più diritte e quelle di corsia arrivano fin quasi all'orizzonte. Tolti anche i lampi prima e dopo la mappa, e la classifica compare già pronta. Le versioni precedenti restano nelle [Releases](../../releases).
+**Novità della v2.1**
+
+- C'è il rumore del motore
+- Con una scheda OPL4 (MoonSound) il menu lo dice da solo: il tasto **O** passa dalla musica FM a quella OPL4
+- Magical Sound Shower è nella tonalità e alla velocità della sala giochi
+
+Le versioni precedenti restano nelle [Releases](../../releases).
 
 ## Cosa serve
 
@@ -38,10 +44,10 @@ Funziona anche su openMSX: le istruzioni sono nel file `LEGGIMI.txt`.
 
 1. Con [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) applica uno dei due file `.bps` alla tua copia di
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 byte, CRC32 `DE4514C0`)
-2. Salva come `OUTRUN2M.ROM` (CRC32 `8D1D2348`) oppure `OUTRUN4M.ROM` (CRC32 `BDE43161`)
+2. Salva come `OUTRUN2M.ROM` (CRC32 `3C605A66`) oppure `OUTRUN4M.ROM` (CRC32 `FC0B1F33`)
 3. Con la MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. La 4 MB con SofaROM non parte, serve `OPFXSD OUTRUN4M.ROM /A8 /U /X`
 
-La musica usa l'FM interno del turbo R. Per sentirla su una MoonSound (OPL4) tieni premuto il tasto O (la lettera) mentre scegli 1 o 2 nel menu, finché non parte la musica.
+La musica usa l'FM interno del turbo R. Con una MoonSound (OPL4) premi il tasto **O** (la lettera) nel menu per passare alla musica OPL4. Questa parte aspetta ancora una prova su una scheda vera.
 
 ## Lo provi?
 
@@ -55,9 +61,15 @@ A free, non-commercial, improved version of Out Run for MSX2 (1988). Landscapes,
 
 > **This page contains the patch only.** I can't include the game ROM or the BIOS files, so you will need your own copy. Thanks for understanding!
 
-**[Download v2.0](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.0_patch.zip)** (`OutRun_V9990_v2.0_patch.zip`)
+**[Download v2.1](https://github.com/Z80Nomad/outrun-turbor-v9990/raw/main/OutRun_V9990_v2.1_patch.zip)** (`OutRun_V9990_v2.1_patch.zip`)
 
-**New in v2.0:** the colour flashes on the START screen, seen on real machines, are gone. Road lines are straighter and lane markings now reach almost to the horizon. The flashes before and after the map are gone too, and the high score table appears already complete. Earlier versions are still in the [Releases](../../releases).
+**New in v2.1**
+
+- Engine sound
+- With an OPL4 card (MoonSound) the menu tells you so: the **O** key switches between FM and OPL4 music
+- Magical Sound Shower is now in the arcade key and at arcade speed
+
+Earlier versions are still in the [Releases](../../releases).
 
 **You need**
 
@@ -75,10 +87,10 @@ It also runs on openMSX: see `README.txt`.
 
 1. Use [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js) to apply one of the two `.bps` files to your own copy of
    `Outrun - Sega (1988) [Enhanced SMS BGM].rom` (409600 bytes, CRC32 `DE4514C0`)
-2. Save it as `OUTRUN2M.ROM` (CRC32 `8D1D2348`) or `OUTRUN4M.ROM` (CRC32 `BDE43161`)
+2. Save it as `OUTRUN2M.ROM` (CRC32 `3C605A66`) or `OUTRUN4M.ROM` (CRC32 `FC0B1F33`)
 3. With the MegaFlashROM SCC+ SD: `SROM /E /D9 /R3 OUTRUN2M.ROM`. The 4 MB version does not start from SofaROM: use `OPFXSD OUTRUN4M.ROM /A8 /U /X`
 
-The music uses the internal FM of the turbo R. To hear it on a MoonSound (OPL4), hold the letter O while you choose 1 or 2 in the menu, until the music starts.
+The music uses the internal FM of the turbo R. With a MoonSound (OPL4), press the letter **O** in the menu to switch to the OPL4 music. This part has not been tried on a real card yet.
 
 **Trying it?** Fill in `SCHEDA_PROVA.txt` from the zip, or write in [Issues](../../issues). Two lines are enough: does it start, is it smooth, can you hear the music.
 
